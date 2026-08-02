@@ -1,0 +1,648 @@
+     /* ---------- reset & base ---------- */
+     * {
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+     }
+
+     body {
+         font-family: 'Inter', sans-serif;
+     }
+
+     .page-container {
+         width: 1440px;
+         height: 1700px;
+         background-color: #f3f3f377;
+     }
+
+     /* ---------- header ---------- */
+     .phoneicon {
+         display: none;
+     }
+
+     header {
+         display: flex;
+         align-items: center;
+         height: 88px;
+         /* width: 1440px;*/
+         background-color: #9595950F;
+         color: #383C3E;
+     }
+
+     .App-logo {
+         width: 70px;
+         height: 32px;
+         margin-left: 161px;
+         margin-right: 185px;
+         color: #959595;
+         cursor: pointer;
+         border: none;
+     }
+
+     /* ---------- navigation menu ---------- */
+     .hamburger {
+         display: none;
+         font-size: 28px;
+         color: 383C3E;
+         cursor: pointer;
+         background: none;
+         border: none;
+     }
+
+     .Menu {
+         display: flex;
+         gap: 32px;
+         list-style: none;
+     }
+
+     .Menu a {
+         text-decoration: none;
+         font-weight: 400;
+         font-size: 14px;
+         line-height: 18px;
+         letter-spacing: 0.5px;
+         vertical-align: middle;
+         color: #383C3E;
+     }
+
+     /* ---------- main content ---------- */
+     .pageContent {
+         align-items: center;
+         display: flex;
+     }
+
+     .left-side {
+         margin-left: 161px;
+         width: 548px;
+     }
+
+     .contact-us {
+         width: 547px;
+         height: 70px;
+         opacity: 1;
+         margin-top: 80px;
+         font-weight: 700;
+         font-size: 44px;
+         line-height: 160%;
+         letter-spacing: 0.2px;
+         color: #383C3E;
+     }
+
+     .statement {
+         width: 547px;
+         height: 52px;
+         margin-top: 24px;
+         left: 161px;
+         opacity: 1;
+         font-weight: 400;
+         font-size: 16px;
+         line-height: 160%;
+         letter-spacing: 0.3px;
+         color: #737B7D;
+     }
+
+     /* =========form ========== */
+
+     .Form {
+         height: 762px;
+         margin-top: 92px;
+         left: 161px;
+         gap: 8px;
+         opacity: 1;
+     }
+
+     .Form .InputDiv {
+         display: flex;
+         flex-direction: column;
+         padding-bottom: 60px;
+         opacity: 1;
+     }
+
+     .Form .InputSpan {
+         display: flex;
+         flex-direction: row;
+         gap: 24px;
+         padding-bottom: 46px;
+     }
+
+     .address {
+         width: 357px;
+         height: 38px;
+         opacity: 1;
+     }
+
+     .postcode {
+         width: 167px;
+         height: 38px;
+         opacity: 1;
+     }
+
+     /* -------- upload-file-area ----------- */
+
+     .field-group-full-width {
+         width: 548px;
+         gap: 12px;
+         margin-top: 4px;
+         opacity: 1;
+     }
+
+     .upload-button {
+         width: 550px;
+         height: 130px;
+         border: 1px solid #ccc;
+         gap: 10px;
+         opacity: 1;
+         border-width: 1px;
+         border-style: dashed;
+         padding-top: 40px;
+         padding-right: 16px;
+         padding-bottom: 40px;
+         padding-left: 16px;
+     }
+
+     .file-note {
+         font-weight: 400;
+         font-size: 10px;
+         letter-spacing: 0.5px;
+         vertical-align: middle;
+         color: #8E8E8E;
+         margin-top: 12px;
+     }
+
+     /* =========read terms ========== */
+     .Read-our-terms {
+         border: none;
+         color: #008F17;
+         background-color: transparent;
+         margin: 20px auto 0;
+         display: block;
+         border-bottom: 2px solid #008F17;
+         margin-top: 20px;
+         padding-top: 16px;
+     }
+
+     #termsDialog {
+         width: 550px;
+         height: 400px;
+         background-color: #f8c7c7;
+         border: none;
+         border-radius: 8px;
+         padding: 20px;
+         position: fixed;
+         top: 25%;
+         left: 25%;
+     }
+
+     #termsDialog::backdrop {
+         background-color: rgba(50, 49, 49, 0.338);
+     }
+
+     .terms {
+         height: 250px;
+         overflow-y: auto;
+         border: 1px solid #ddd;
+         padding: 10px;
+         margin: 15px 0;
+     }
+
+     .terms-text {
+         font-weight: 400;
+         font-size: 14px;
+         line-height: 160%;
+         letter-spacing: 0.5px;
+         color: #7d8284;
+     }
+
+     .AcceptTerm {
+         margin-right: 8px;
+         font-size: 14px;
+         color: #4e5051;
+     }
+
+     .closeTerms {
+         background-color: #fa2c2c;
+         border-radius: 40px;
+         Padding: 8px 12px;
+         Border: none;
+         cursor: pointer;
+     }
+
+     .readtermsbottom {
+         position: sticky;
+         background: #f8c7c7;
+         justify-content: space-between;
+         align-items: center;
+     }
+
+     /* =========submit button ========== */
+
+     .submit-button {
+         border: none;
+         color: #ffffff;
+         background-color: #008F17;
+         width: 547px;
+         height: 54px;
+         margin-top: 40px;
+         left: 161px;
+         gap: 10px;
+         opacity: 1;
+         padding: 16px;
+     }
+
+     /* =========privacy policy ========== */
+
+     .checkbox-container {
+         width: 365px;
+         height: 48px;
+         gap: 8px;
+         opacity: 1;
+         padding-top: 29px;
+         color: #383C3E;
+     }
+
+     .checkboxNote {
+         font-weight: 400;
+         font-size: 14px;
+         line-height: 160%;
+         letter-spacing: 0.5px;
+         vertical-align: middle;
+         width: 313px;
+         height: 22px;
+         opacity: 1;
+         color: #383C3E;
+     }
+
+     /* ---------- input fields ---------- */
+     input {
+         color: #000;
+         border: 0ch;
+         border-bottom: 1px solid;
+     }
+
+     .inputline {
+         color: #737B7D;
+         background-color: #00000000;
+         font-weight: 400;
+         font-size: 16px;
+         line-height: 160%;
+         letter-spacing: 0.5px;
+         vertical-align: middle;
+         padding-bottom: 11px;
+     }
+
+     /*--------------right side----------------*/
+     .right-side {
+         margin-left: 215px;
+     }
+
+     /* ---------- offices locations ---------- */
+
+     .smallSecTitlle {
+         margin-bottom: 32px;
+         font-weight: 700;
+         font-size: 16px;
+         line-height: 160%;
+         letter-spacing: 0.5px;
+         vertical-align: middle;
+         opacity: 1;
+         color: #383C3E;
+     }
+
+     .offices-locations {
+         width: 357px;
+         height: 204px;
+         margin-bottom: 80px;
+     }
+
+     .offices-locations-item {
+         font-weight: 400;
+         font-size: 16px;
+         line-height: 160%;
+         letter-spacing: 0.5px;
+         vertical-align: middle;
+         opacity: 1;
+         color: #383C3E;
+         margin-bottom: 24px;
+         font-family: 'Inter', sans-serif;
+     }
+
+     /* ---------- For Quick Inquiries ---------- */
+     .ForQuickInquiries {
+         width: 357px;
+         height: 134px;
+         gap: 32px;
+         margin-bottom: 80px;
+     }
+
+     .flag-num {
+         display: flex;
+         font-weight: 400;
+         font-size: 16px;
+         color: #383C3E;
+         line-height: 160%;
+         letter-spacing: 0.5px;
+         vertical-align: middle;
+         margin-bottom: 24px;
+     }
+
+     /* ---------- Join Our Newsletter? ---------- */
+     .JoinOurNewsletter {
+         width: 357px;
+         height: 134px;
+         gap: 32px;
+         margin-bottom: 80px;
+     }
+
+     .buttonNewsletter {
+         width: 71px;
+         height: 50px;
+         gap: 10px;
+         opacity: 1;
+         padding: 16px;
+         background-color: #008F17;
+         color: #ffffff;
+         border: none;
+     }
+
+     .PhoneBottom {
+         display: none;
+     }
+
+     .error-message {
+         visibility: hidden;
+         color: #D40D0D;
+         font-weight: 400;
+         font-size: 10px;
+         margin-top: 12px;
+         letter-spacing: 0.5px;
+     }
+
+     .FormSubmitted,
+     .EmailSubmitted {
+         position: fixed;
+         top: 20px;
+         right: 20px;
+         background-color: #008F17;
+         color: white;
+         padding: 14px 22px;
+         border-radius: 8px;
+         font-size: 14px;
+         opacity: 0;
+         visibility: hidden;
+     }
+
+     .FormSubmitted.show,
+     .EmailSubmitted.show {
+         opacity: 1;
+         visibility: visible;
+     }
+
+     /*=======single-page =============*/
+
+     .loader {
+         display: none;
+         position: fixed;
+         top: 50%;
+         left: 50%;
+         transform: translate(-50%, -50%);
+         padding: 15px 25px;
+         background: #fff;
+         border: 1px solid #ccc;
+         border-radius: 8px;
+         font-weight: bold;
+         box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+     }
+
+     .companyContent {
+         display: none;
+         padding: 20px;
+         color: #313131;
+         background-color: #eae9e9;
+         border-radius: 8px;
+         margin: 30px auto;
+         width: 80%;
+     }
+
+     /* ------ Responseve menue------ */
+
+     @media (max-width: 768px) {
+
+         /*========= FOR HEADER=============*/
+         .phoneicon {
+             display: block;
+         }
+
+         .header {
+             height: 24px;
+             background-color: #f3f3f377;
+             top: 60px;
+             margin-left: 16px;
+         }
+
+         .hamburger {
+             display: block;
+             margin-right: 0;
+         }
+
+         .App-logo {
+             display: none;
+         }
+
+         .Menu {
+             display: none;
+             position: absolute;
+             top: 80px;
+             left: 10px;
+             width: 200px;
+             background-color: #f3f3f3;
+             padding: 15px;
+             border: 1px solid #ddd;
+             border-radius: 8px;
+             flex-direction: column;
+             align-items: center;
+             gap: 10px;
+         }
+
+         .Menu.open {
+             display: flex;
+         }
+
+         .Menu a {
+             display: block;
+             padding: 10px;
+             text-align: center;
+         }
+
+         /*========= FOR CONTENT=============*/
+         .page-container {
+             width: 100%;
+             height: auto;
+         }
+
+         .pageContent {
+             align-items: center;
+             flex-wrap: wrap;
+             width: 100%;
+         }
+
+         .left-side {
+             margin-left: 19px;
+             width: 100%;
+             margin-right: 16px;
+         }
+
+         .contact-us {
+             height: 58px;
+             top: 116px;
+             font-weight: 700;
+             font-size: 36px;
+             width: 100%;
+         }
+
+         .left-side p {
+             font-size: 14px;
+             height: 66px;
+             top: 146px;
+
+         }
+
+         .Form {
+             height: 770px;
+             margin-top: 60px;
+             gap: 4px;
+         }
+
+         .Form .InputDiv {
+             padding-bottom: 30px;
+             gap: 11px;
+         }
+
+         .inputline {
+             font-size: 14px;
+         }
+
+         .Form .InputSpan {
+             display: flex;
+             flex-direction: column;
+             opacity: 1;
+             padding-bottom: 30px;
+             gap: 11px;
+         }
+
+         .address {
+             width: 100%;
+             height: 34px;
+         }
+
+         .postcode {
+             width: 100%;
+             height: 34px;
+             margin-top: 20px;
+         }
+
+         .field-group-full-width {
+             width: 100%;
+             height: 132px;
+             top: 1118px;
+         }
+
+         .upload-button {
+             width: 100%;
+             height: 104px;
+         }
+
+         .file-note {
+             line-height: 160%;
+         }
+
+         .error-message {
+             size: 10px;
+             margin-top: 8px;
+         }
+
+         .Read-our-terms {
+             margin: 20px auto 0;
+             margin-top: 20px;
+             padding-top: 16px;
+         }
+
+         #termsDialog {
+             width: 370px;
+             height: 300px;
+             padding: 10px;
+             top: 15%;
+             left: 20%;
+         }
+
+         .terms {
+             height: 200px;
+             padding: 5px;
+             margin: 5px 0;
+         }
+
+         .terms-text {
+             font-weight: 100;
+             font-size: 10px;
+             line-height: 110%;
+             letter-spacing: 0.3px;
+         }
+
+         .AcceptTerm {
+             font-size: 10px;
+         }
+
+         .closeTerms {
+             margin-left: 0px;
+         }
+
+         .submit-button {
+             width: 100%;
+             height: 54px;
+             top: 1310px;
+         }
+
+         .checkbox-container {
+             width: 323px;
+             height: 48px;
+             top: 1380px;
+             /* padding-top: 30px;*/
+         }
+
+         .checkboxNote {
+             width: 271px;
+             height: 19px;
+             font-size: 12px;
+         }
+
+         .right-side {
+             margin-left: 16px;
+             margin-top: 440px;
+             margin-right: 16px;
+         }
+
+         .smallSecTitlle {
+             width: 357px;
+             height: 26px;
+         }
+
+         .offices-locations {
+             margin-bottom: 40px;
+             gap: 16px;
+         }
+
+         .ForQuickInquiries {
+             margin-top: 40px;
+         }
+
+         .buttonNewsletter {
+             width: 74px;
+             height: 46px;
+             top: 58px;
+             left: 284px;
+         }
+
+         .PhoneBottom {
+             margin-top: 61px;
+             display: block;
+         }
+     }
